@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Times New Roman, serif;
+}
+
+body{
+    background:#fff;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.left{
+    width:45%;
+}
+
+.left img{
+    width:100%;
+}
+
+.right{
+    width:55%;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+hr{
+    border:1px solid red;
+    margin-bottom:30px;
+}
+
+.row{
+    display:flex;
+    align-items:flex-start;
+    margin-bottom:20px;
+}
+
+.row label{
+    width:170px;
+    font-size:20px;
+}
+
+.row input[type=text],
+.row input[type=tel],
+.row input[type=date],
+.row input[type=time]{
+    width:180px;
+    height:30px;
+    margin-right:20px;
+    padding:5px;
+}
+
+textarea{
+    width:320px;
+    resize:none;
+}
+
+.checks{
+    font-size:18px;
+}
+
+button{
+    margin-left:170px;
+    padding:5px 20px;
+    cursor:pointer;
+}
